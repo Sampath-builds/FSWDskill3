@@ -1,0 +1,53 @@
+package com.example.HQL_demo;
+
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.GenerationType;
+import javax.persistence.Id;
+import javax.persistence.Table;
+
+@Entity
+@Table
+public class Student {
+     @Id  
+     @GeneratedValue(strategy = GenerationType.IDENTITY)
+	int id;
+    String name;
+    String dept;
+    int marks;
+    
+    public Student() {}
+
+    public Student(String name, String dept, int marks) {
+        this.name = name;
+        this.dept = dept;
+        this.marks = marks;
+    }
+
+    
+	public int getId() {
+		return id;
+	}
+	public void setId(int id) {
+		this.id = id;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getDept() {
+		return dept;
+	}
+	public void setDept(String dept) {
+		this.dept = dept;
+	}
+	public int getMarks() {
+		return marks;
+	}
+	public void setMarks(int marks) {
+		this.marks = marks;
+	}
+    
+}
